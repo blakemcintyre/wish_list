@@ -245,7 +245,7 @@ GEM
       rspec-expectations (~> 3.13)
       rspec-mocks (~> 3.13)
       rspec-support (~> 3.13)
-    rspec-support (3.13.7)
+    rspec-support (3.13.8)
     sassc (2.4.0)
       ffi (~> 1.9)
     sassc-rails (2.1.2)
