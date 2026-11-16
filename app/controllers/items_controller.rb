@@ -1,6 +1,5 @@
 class ItemsController < ApplicationController
   before_action :authenticate_user!
-  before_action :set_side_bar_lists, only: [:edit, :index]
   before_action :set_item, only: %i(edit update destroy)
 
   def index

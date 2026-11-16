@@ -2,14 +2,15 @@
 
 <h1>Listing Users</h1>
 
+<div class="table-responsive">
 <table class="table">
   <thead>
     <tr>
-      <th>ID</th>
+      <th class="d-none d-sm-table-cell">ID</th>
       <th>Name</th>
       <th>Email</th>
-      <th>Last Login</th>
-      <th>Login Count</th>
+      <th class="d-none d-md-table-cell">Last Login</th>
+      <th class="d-none d-md-table-cell">Login Count</th>
       <th></th>
     </tr>
   </thead>
@@ -17,16 +18,17 @@
   <tbody>
     <% @users.each do |user| %>
       <tr>
-        <td><%= link_to user.id, edit_user_path(user) %></td>
+        <td class="d-none d-sm-table-cell"><%= link_to user.id, edit_user_path(user) %></td>
         <td><%= user.name %></td>
         <td><%= user.email %></td>
-        <td><%= user.last_sign_in_at %></td>
-        <td><%= user.sign_in_count %></td>
+        <td class="d-none d-md-table-cell"><%= user.last_sign_in_at %></td>
+        <td class="d-none d-md-table-cell"><%= user.sign_in_count %></td>
         <td><%= link_to 'Destroy', user, data: { turbo_method: :delete, turbo_confirm: 'Are you sure?' } %></td>
       </tr>
     <% end %>
   </tbody>
 </table>
+</div>
 
 <br>
 

@@ -2,7 +2,7 @@
     data-controller="inline-edit"
     data-inline-edit-url-value="<%= list_category_path(list, category) %>"
     data-inline-edit-param-key-value="category">
-  <th>
+  <th class="category-name">
     <span data-inline-edit-target="show"><%= category.name %></span>
     <input data-inline-edit-target="edit nameInput"
            data-action="keydown->inline-edit#saveOnEnter"

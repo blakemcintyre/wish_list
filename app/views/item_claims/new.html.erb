@@ -1,7 +1,7 @@
 <h3>Add Claim for <%= @item.name %></h3>
 
 <div class="row">
-  <div class="col-md-4">
+  <div class="col-12 col-md-8 col-lg-4">
     <%= form_with(model: @item_claim) do |f| %>
     <%= f.hidden_field :item_id %>
     <%= f.hidden_field :user_id %>

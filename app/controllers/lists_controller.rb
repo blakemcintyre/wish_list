@@ -1,6 +1,5 @@
 class ListsController < ApplicationController
   before_action :authenticate_user!
-  before_action :set_side_bar_lists
   before_action :set_list, only: %i(edit update destroy remove_claimed)
   respond_to :html, :json
 

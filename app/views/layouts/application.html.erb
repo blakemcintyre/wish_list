@@ -2,18 +2,21 @@
 <html>
 <head>
   <title>WishList</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <%= stylesheet_link_tag 'application', media: 'all' %>
   <%= javascript_importmap_tags %>
   <%= csrf_meta_tags %>
 </head>
 <body>
   <!-- Top Header -->
-  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <nav class="navbar navbar-expand-lg navbar-light bg-light px-3">
   <a class="navbar-brand" href="/">Wish List</a>
-  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-    <span class="navbar-toggler-icon"></span>
-  </button>
-  <div class="collapse navbar-collapse" id="navbarNav">
+  <% if current_user %>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  <% end %>
+  <div class="collapse navbar-collapse px-2 px-lg-0" id="navbarNav">
     <% if current_user %>
       <ul class="navbar-nav ms-auto">
         <% if current_user.admin? %>
@@ -34,8 +37,8 @@
 <!-- --------------------------------------------------------------------->
   <div class="container-fluid">
     <div class="row">
-      <div id="side-user-list" class="col-1 col-md-1"><%= render 'shared/list_links' if current_user %></div>
-      <div class="col-11 col-md-11 flash-message">
+      <div id="side-user-list" class="col-12 col-lg-2"><%= render 'shared/list_links' if current_user %></div>
+      <div class="col-12 col-lg-10 flash-message">
         <% if notice.present? %>
           <p class="lead bg-success"><%= notice %></p>
         <% end %>

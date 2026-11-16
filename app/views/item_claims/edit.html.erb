@@ -1,7 +1,7 @@
 <h3>Edit Claim for <%= @item_claim.item.name %></h3>
 
 <div class="row">
-  <div class="col-md-4">
+  <div class="col-12 col-md-8 col-lg-4">
     <%= form_with(model: @item_claim) do |f| %>
 
       <% unless @item_claim.errors.empty? %>

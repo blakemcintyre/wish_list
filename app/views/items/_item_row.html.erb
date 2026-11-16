@@ -4,7 +4,7 @@
     <% if sub_category %>
       <td class="sub-category-indent"></td>
     <% end %>
-    <td colspan="<%= sub_category ? 1 : 2 %>"><%= item.name %></td>
+    <td class="item-name" colspan="<%= sub_category ? 1 : 2 %>"><%= item.name %></td>
     <td class="grey"><%= item.quantity.presence || image_tag("icons/infinity.svg", alt: "Unlimited") %></td>
     <td><%= link_to "Claim", new_item_claim_url(item_id: item.id), class: "btn btn-primary btn-xs"%></td>
   <% end %>

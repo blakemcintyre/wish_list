@@ -3,6 +3,8 @@ class ApplicationController < ActionController::Base
   # For APIs, you may want to use :null_session instead.
   protect_from_forgery with: :exception
 
+  before_action :set_side_bar_lists, if: :user_signed_in?
+
   private
 
   def set_side_bar_lists

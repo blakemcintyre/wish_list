@@ -1,5 +1,5 @@
 class ItemClaimsController < ApplicationController
-  before_action :set_side_bar_lists, only: [:index]
+  before_action :authenticate_user!
   respond_to :json
 
   def index

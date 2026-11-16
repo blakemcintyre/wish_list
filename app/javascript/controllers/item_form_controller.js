@@ -5,7 +5,7 @@ export default class extends Controller {
   static values = { url: String, categoryId: String, listId: String }
 
   async submit(event) {
-    if (event.key !== "Enter") return
+    if (event.type === "keydown" && event.key !== "Enter") return
     event.preventDefault()
 
     const name = this.nameInputTarget.value.trim()

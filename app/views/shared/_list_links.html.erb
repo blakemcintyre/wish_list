@@ -1,14 +1,18 @@
 <% if @side_bar_lists.present? %>
+  <h6 class="side-lists-title d-lg-none">Your Lists</h6>
   <ul class="list-unstyled side-lists">
   <% @side_bar_lists.each do |list| %>
-    <li>
-      <% if list == @list && request.path.include?('claimable') %>
-        <%= list.name %>
+    <% active_list = list == @list && request.path.include?('claimable') %>
+    <li class="side-list-item<%= ' side-list-item--active' if active_list %>">
+      <% if active_list %>
+        <span class="side-list-link"><%= list.name %></span>
       <% else %>
-        <%= link_to list.name, list_claimable_path(list.id) %>
+        <%= link_to list.name, list_claimable_path(list.id), class: 'side-list-link' %>
       <% end %>
       <% if list.current_user_edit %>
-        <%= link_to image_tag('icons/pencil.svg', alt: 'Edit Items', class: 'hidden-edit-link'), list_items_path(list.id) %>
+        <%= link_to list_items_path(list.id), class: 'hidden-edit-link', title: 'Edit Items' do %>
+          <%= image_tag 'icons/pencil.svg', alt: 'Edit Items' %>
+        <% end %>
       <% end %>
     </li>
   <% end %>
