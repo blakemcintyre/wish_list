@@ -161,7 +161,7 @@ GEM
     prettyprint (0.2.1)
     prism (2.1.0-arm64-darwin)
     prism (2.1.0-x86_64-linux-gnu)
-    pry (0.16.0)
+    pry (0.16.1)
       coderay (~> 1.1)
       method_source (~> 1.0)
       reline (>= 0.6.0)
