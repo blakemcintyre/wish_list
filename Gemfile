@@ -15,7 +15,7 @@ gem "bootstrap", "~> 5"
 gem "pry-byebug", "~> 3.4"
 gem "pry-rails"
 gem "awesome_print", "~> 1.7"
-gem "sorted_set", "~> 1.0.3"
+gem "sorted_set", "~> 1.1"
 gem "puma"
 
 group :development do
@@ -24,6 +24,6 @@ end
 
 group :test do
   gem "factory_bot_rails", "~> 6.4"
-  gem "rspec-rails", "~> 8.0.3"
+  gem "rspec-rails", "~> 8.1"
   gem 'rails-controller-testing'
 end
